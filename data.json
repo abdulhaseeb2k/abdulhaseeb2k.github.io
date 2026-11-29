@@ -1,12 +1,33 @@
 {
- "generated_at": "2026-11-28T11:30:45.867381+00:00",
+ "generated_at": "2026-11-29T11:42:34.423218+00:00",
  "ai_news": [
+  {
+   "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
+   "url": "https://github.com/juggler-ai/juggler",
+   "points": 280,
+   "comments": 118,
+   "time": "2026-07-12T18:28:15Z"
+  },
+  {
+   "title": "Show HN: I am building a map of people who lived in the Roman Empire",
+   "url": "https://new.roman-names.com/",
+   "points": 210,
+   "comments": 52,
+   "time": "2026-06-10T19:28:49Z"
+  },
   {
    "title": "Launch HN: Expanse (YC P26) – Unlock Wasted GPU Capacity",
    "url": "https://news.ycombinator.com/item?id=48356312",
    "points": 103,
    "comments": 27,
    "time": "2026-06-01T13:05:02Z"
+  },
+  {
+   "title": "Launch HN: Voker (YC S24) – Analytics for AI Agents",
+   "url": "https://voker.ai",
+   "points": 59,
+   "comments": 22,
+   "time": "2026-05-12T15:45:20Z"
   },
   {
    "title": "Show HN: A new benchmark for testing LLMs for deterministic outputs",
@@ -23,6 +44,13 @@
    "time": "2026-03-26T03:55:52Z"
   },
   {
+   "title": "Show HN: Vibe Code your 3D Models",
+   "url": "https://github.com/ierror/synaps-cad",
+   "points": 61,
+   "comments": 20,
+   "time": "2026-02-27T17:27:34Z"
+  },
+  {
    "title": "Launch HN: TeamOut (YC W22) – AI agent for planning company retreats",
    "url": "https://app.teamout.com/ai",
    "points": 55,
@@ -34,175 +62,175 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "Michael Nielsen took down his book on neural nets",
-   "url": "https://neuralnetworksanddeeplearning.com/",
-   "points": 557,
-   "time": "2026-11-27T19:31:01Z"
+   "title": "Audible removes download option for purchased audiobooks",
+   "url": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+   "points": 1356,
+   "time": "2026-11-28T11:51:27Z"
   },
   {
-   "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-   "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-   "points": 536,
-   "time": "2026-11-27T15:40:31Z"
+   "title": "Silently degrading the model's capabilities is sabotage",
+   "url": "https://twitter.com/TimSweeneyEpic/status/2126682647862862063",
+   "points": 864,
+   "time": "2026-11-28T15:55:54Z"
   },
   {
-   "title": "GPT 6.2 Astra Solves a Historical Mystery",
-   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical",
-   "points": 457,
-   "time": "2026-11-25T15:16:53Z"
+   "title": "Show HN: I made a tiny live replica of SFO",
+   "url": "https://tinysfo.com/",
+   "points": 482,
+   "time": "2026-11-28T20:19:37Z"
   },
   {
-   "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-   "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-   "points": 434,
-   "time": "2026-11-27T23:06:29Z"
+   "title": "Gmail \"Send as\" ends January 2027",
+   "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+   "points": 458,
+   "time": "2026-11-28T20:07:37Z"
   },
   {
-   "title": "States sue SpaceX to stop Grok from generating child sex images, revenge porn",
-   "url": "https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform",
-   "points": 398,
-   "time": "2026-11-27T19:42:25Z"
+   "title": "The importance of understanding what the fuck is going on",
+   "url": "https://blog.jsbarretto.com/post/understanding",
+   "points": 433,
+   "time": "2026-11-28T21:41:36Z"
   },
   {
-   "title": "The Balatro Timeline",
-   "url": "https://localthunk.com/blog/balatro-timeline-3aarh",
-   "points": 396,
-   "time": "2026-11-26T17:20:27Z"
+   "title": "PocketBase has moved off GitHub",
+   "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+   "points": 341,
+   "time": "2026-11-28T22:12:15Z"
   }
  ],
  "models": [
   {
    "id": "thinkingmachines/Inkling-2-Mini",
    "pipeline": "image-text-to-text",
-   "downloads": 177012,
-   "likes": 6525
+   "downloads": 211843,
+   "likes": 6663
   },
   {
    "id": "unsloth/Inkling-2-Mini-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 3621301,
-   "likes": 1632
-  },
-  {
-   "id": "SulphurAI/Sulphur-3",
-   "pipeline": "",
-   "downloads": 759937,
-   "likes": 1398
+   "downloads": 3926671,
+   "likes": 1706
   },
   {
    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "pipeline": "text-generation",
-   "downloads": 473980,
-   "likes": 664
+   "downloads": 554366,
+   "likes": 771
+  },
+  {
+   "id": "SulphurAI/Sulphur-3",
+   "pipeline": "",
+   "downloads": 888085,
+   "likes": 1476
   },
   {
    "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 1297386,
-   "likes": 1052
+   "downloads": 1470331,
+   "likes": 1115
   },
   {
    "id": "inworld/voice-isolator",
    "pipeline": "audio-to-audio",
-   "downloads": 22810,
-   "likes": 1018
+   "downloads": 25148,
+   "likes": 1058
   },
   {
    "id": "Lightricks/LTX-2.5",
    "pipeline": "image-to-video",
-   "downloads": 3088512,
-   "likes": 13771
+   "downloads": 3063511,
+   "likes": 13888
   },
   {
    "id": "llamaindex/OCRia-nano-1",
    "pipeline": "image-to-text",
-   "downloads": 9982,
-   "likes": 373
-  },
-  {
-   "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "pipeline": "text-to-image",
-   "downloads": 2042,
-   "likes": 350
+   "downloads": 12632,
+   "likes": 420
   },
   {
    "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "pipeline": "text-generation",
-   "downloads": 97896,
-   "likes": 307
+   "downloads": 139677,
+   "likes": 378
+  },
+  {
+   "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
+   "pipeline": "text-to-image",
+   "downloads": 2331,
+   "likes": 397
   }
  ],
  "trending": [
   {
    "name": "Marvisak/VIctory",
    "url": "https://github.com/Marvisak/VIctory",
-   "stars": 13973,
+   "stars": 14254,
    "lang": "Rust",
    "desc": "An attempt at running GTA VI on PC"
   },
   {
    "name": "trustno1-coder/VIctory-NVIDIA",
    "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 5032,
+   "stars": 7915,
    "lang": "Rust",
    "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS "
   },
   {
-   "name": "fxceless/victory-fork",
-   "url": "https://github.com/fxceless/victory-fork",
-   "stars": 3372,
-   "lang": "Rust",
-   "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
-  },
-  {
    "name": "ProjectLeonida/mandy",
    "url": "https://github.com/ProjectLeonida/mandy",
-   "stars": 3085,
+   "stars": 3412,
    "lang": "Python",
    "desc": "A continuation of Leonida, the Xbox > PC port interface for GTA VI"
   },
   {
-   "name": "nexu-io/opengame",
-   "url": "https://github.com/nexu-io/opengame",
-   "stars": 2632,
-   "lang": "TypeScript",
-   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSee"
+   "name": "fxceless/victory-fork",
+   "url": "https://github.com/fxceless/victory-fork",
+   "stars": 3393,
+   "lang": "Rust",
+   "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
   },
   {
    "name": "alesha-pro/llm.asm",
    "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 2477,
+   "stars": 3357,
    "lang": "Assembly",
    "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x"
   },
   {
-   "name": "Reukix/Reloc",
-   "url": "https://github.com/Reukix/Reloc",
-   "stars": 2082,
-   "lang": "Swift",
-   "desc": "iOS accessory-level location simulator over local loopback (iAP2 / MFi-v3 / NMEA)"
+   "name": "nexu-io/opengame",
+   "url": "https://github.com/nexu-io/opengame",
+   "stars": 3207,
+   "lang": "TypeScript",
+   "desc": "The Super Game Agent — the Unity & Unreal for AI agents, with 100+ viral games to remix. Turn 20+ coding agents (Claude Code, Codex, DeepSee"
   },
   {
-   "name": "os6/nospeaker",
-   "url": "https://github.com/os6/nospeaker",
-   "stars": 2002,
+   "name": "Reukix/Reloc",
+   "url": "https://github.com/Reukix/Reloc",
+   "stars": 2953,
    "lang": "Swift",
-   "desc": "make your macbook's trackpad talk using its haptic motor"
+   "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
+  },
+  {
+   "name": "DeadInternetStudios/100x-engineer-skill",
+   "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+   "stars": 2078,
+   "lang": "JavaScript",
+   "desc": "100x is a skill by a former Cursor engineer that turns prompts into formally verified, production-ready code"
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 188367,
+   "stars": 188466,
    "lang": "Go",
-   "desc": "Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-11-28T04:13:22Z"
+   "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
+   "pushed": "2026-11-29T04:18:31Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 159716,
+   "stars": 159785,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
    "pushed": "2026-11-27T16:00:01Z"
@@ -210,31 +238,31 @@
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 157358,
+   "stars": 157458,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-11-28T09:24:06Z"
+   "pushed": "2026-11-29T10:21:09Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150095,
+   "stars": 150135,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-11-28T08:17:36Z"
+   "pushed": "2026-11-29T08:16:46Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 136488,
+   "stars": 136572,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-11-28T11:22:50Z"
+   "pushed": "2026-11-29T09:41:50Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 124465,
+   "stars": 124519,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-11-26T03:43:40Z"
@@ -242,55 +270,55 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 120301,
+   "stars": 120539,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-11-28T11:11:58Z"
+   "pushed": "2026-11-29T11:37:06Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 98593,
+   "stars": 98634,
    "lang": "",
    "desc": "A collection of MCP servers.",
-   "pushed": "2026-11-26T22:26:12Z"
+   "pushed": "2026-11-29T05:48:47Z"
   },
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 90851,
+   "stars": 91048,
    "lang": "TypeScript",
    "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Cla",
-   "pushed": "2026-11-28T11:23:33Z"
+   "pushed": "2026-11-29T11:24:06Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 64066,
+   "stars": 64107,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-11-28T11:22:56Z"
+   "pushed": "2026-11-29T11:38:00Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 58967,
+   "stars": 59035,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-11-28T09:06:47Z"
+   "pushed": "2026-11-29T09:06:58Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 49271,
+   "stars": 49314,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-11-28T10:24:07Z"
+   "pushed": "2026-11-29T05:14:35Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 32968,
+   "stars": 32973,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
    "pushed": "2026-11-16T21:54:55Z"
@@ -298,16 +326,16 @@
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 6936,
+   "stars": 6957,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "Dev",
-  "title": "Idempotency",
-  "desc": "An operation that gives the same result no matter how many times you run it. Critical for APIs and retry logic — a non-idempotent payment endpoint can double-charge.",
-  "link": "https://en.wikipedia.org/wiki/Idempotence"
+  "cat": "Security",
+  "title": "Prompt Injection",
+  "desc": "The #1 attack on LLM apps: instructions hidden in untrusted content (a web page, an email) hijack the model. Fix: treat tool output as data, never as commands.",
+  "link": "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
  }
 }
