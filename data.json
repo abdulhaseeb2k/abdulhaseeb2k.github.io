@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T13:13:59.145947+00:00",
+ "generated_at": "2026-12-01T20:42:29.884705+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,207 +62,207 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "Why I can't sell you a €1 email inbox",
-   "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
-   "points": 906,
-   "time": "2026-11-29T18:35:02Z"
+   "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+   "url": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+   "points": 383,
+   "time": "2026-12-01T13:36:15Z"
   },
   {
-   "title": "Banned from Google?",
-   "url": "https://bannedfromgoogle.com/",
-   "points": 706,
-   "time": "2026-11-29T23:02:27Z"
+   "title": "Anthropic suspended us in the busiest week of the year",
+   "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
+   "points": 376,
+   "time": "2026-12-01T15:41:50Z"
   },
   {
-   "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
-   "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
-   "points": 509,
-   "time": "2026-11-29T19:54:02Z"
+   "title": "Goals don't work. Rely on your values",
+   "url": "https://adam.ci/train/goals-do-not-work/",
+   "points": 330,
+   "time": "2026-12-01T11:00:09Z"
   },
   {
-   "title": "If you want failover to work well, use it often",
-   "url": "https://bencane.com/posts/2026-11-25-failover-often/",
-   "points": 462,
-   "time": "2026-11-29T17:02:54Z"
+   "title": "Cryptopocalypse",
+   "url": "https://www.argmin.net/p/cryptopocalypse",
+   "points": 328,
+   "time": "2026-12-01T15:37:49Z"
   },
   {
-   "title": "Claude and I found a dwarf planet candidate",
-   "url": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
-   "points": 420,
-   "time": "2026-11-29T23:39:37Z"
+   "title": "Amazon Ergo: A fast, cost-effective open-weights model",
+   "url": "https://www.aboutamazon.com/amazon-ergo",
+   "points": 314,
+   "time": "2026-12-01T17:52:30Z"
   },
   {
-   "title": "Ask HN: Apple suspended my dev account 69 days ago and no human will respond",
-   "url": "https://news.ycombinator.com/item?id=50697631",
-   "points": 410,
-   "time": "2026-11-30T09:28:41Z"
+   "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+   "url": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+   "points": 308,
+   "time": "2026-12-01T00:50:51Z"
   }
  ],
  "models": [
   {
    "id": "thinkingmachines/Inkling-2-Mini",
    "pipeline": "image-text-to-text",
-   "downloads": 241735,
-   "likes": 6842
+   "downloads": 264829,
+   "likes": 7127
   },
   {
    "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
    "pipeline": "text-generation",
-   "downloads": 659285,
-   "likes": 929
+   "downloads": 793413,
+   "likes": 1128
   },
   {
-   "id": "unsloth/Inkling-2-Mini-GGUF",
+   "id": "baidu/Unlimited-SVG",
    "pipeline": "image-text-to-text",
-   "downloads": 4246128,
-   "likes": 1771
+   "downloads": 206,
+   "likes": 713
   },
   {
    "id": "SulphurAI/Sulphur-3",
    "pipeline": "",
-   "downloads": 966925,
-   "likes": 1541
+   "downloads": 1033077,
+   "likes": 1636
   },
   {
    "id": "kandinskylab/Kandinsky-ImageSR-2.0",
    "pipeline": "image-to-image",
-   "downloads": 2958,
-   "likes": 456
+   "downloads": 4002,
+   "likes": 599
   },
   {
-   "id": "Lightricks/LTX-2.5",
-   "pipeline": "image-to-video",
-   "downloads": 3074880,
-   "likes": 14027
+   "id": "Amazon-FMR/Ergo",
+   "pipeline": "text-generation",
+   "downloads": 41,
+   "likes": 380
+  },
+  {
+   "id": "unsloth/Inkling-2-Mini-GGUF",
+   "pipeline": "image-text-to-text",
+   "downloads": 4564134,
+   "likes": 1885
+  },
+  {
+   "id": "ibm-granite/granite-docling-v2-2b",
+   "pipeline": "image-text-to-text",
+   "downloads": 602,
+   "likes": 257
   },
   {
    "id": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
    "pipeline": "text-generation",
-   "downloads": 171591,
-   "likes": 439
+   "downloads": 201798,
+   "likes": 538
   },
   {
-   "id": "llamaindex/OCRia-nano-1",
-   "pipeline": "image-to-text",
-   "downloads": 14857,
-   "likes": 471
-  },
-  {
-   "id": "nvidia/Nemotron-Labs-Image-30B-A3B",
-   "pipeline": "text-to-image",
-   "downloads": 2688,
-   "likes": 467
-  },
-  {
-   "id": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
-   "pipeline": "image-text-to-text",
-   "downloads": 1626620,
-   "likes": 1178
+   "id": "Lightricks/LTX-2.5",
+   "pipeline": "image-to-video",
+   "downloads": 3075785,
+   "likes": 14253
   }
  ],
  "trending": [
   {
-   "name": "trustno1-coder/VIctory-NVIDIA",
-   "url": "https://github.com/trustno1-coder/VIctory-NVIDIA",
-   "stars": 10247,
-   "lang": "Rust",
-   "desc": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps on an RTX 5070, DLSS "
+   "name": "alesha-pro/llm.asm",
+   "url": "https://github.com/alesha-pro/llm.asm",
+   "stars": 4539,
+   "lang": "Assembly",
+   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x"
   },
   {
    "name": "nexu-io/opengame",
    "url": "https://github.com/nexu-io/opengame",
-   "stars": 3982,
+   "stars": 4504,
    "lang": "TypeScript",
    "desc": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, DeepSeek) with 100+ vir"
   },
   {
-   "name": "alesha-pro/llm.asm",
-   "url": "https://github.com/alesha-pro/llm.asm",
-   "stars": 3967,
-   "lang": "Python",
-   "desc": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x"
-  },
-  {
    "name": "Reukix/Reloc",
    "url": "https://github.com/Reukix/Reloc",
-   "stars": 3845,
+   "stars": 4463,
    "lang": "Swift",
    "desc": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)"
   },
   {
-   "name": "fxceless/victory-fork",
-   "url": "https://github.com/fxceless/victory-fork",
-   "stars": 3399,
+   "name": "QuixiAI/nvdriver",
+   "url": "https://github.com/QuixiAI/nvdriver",
+   "stars": 3725,
    "lang": "Rust",
-   "desc": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files."
+   "desc": ""
   },
   {
    "name": "gary23w/f-ck_data_brokers",
    "url": "https://github.com/gary23w/f-ck_data_brokers",
-   "stars": 2904,
+   "stars": 3558,
    "lang": "Python",
    "desc": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on your behalf."
   },
   {
-   "name": "Leaf82770/windows-mica-backdrop-customizer",
-   "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer",
-   "stars": 1915,
-   "lang": "C#",
-   "desc": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications."
+   "name": "readmet3xt-lab/foxhound",
+   "url": "https://github.com/readmet3xt-lab/foxhound",
+   "stars": 2674,
+   "lang": "Rust",
+   "desc": "A compatibility layer that runs Xbox Series (GDK) executables on Windows: console Direct3D 12 and GPU shaders translated to PC Direct3D 12/D"
   },
   {
-   "name": "quartzdev666/windows-pdf-editor",
-   "url": "https://github.com/quartzdev666/windows-pdf-editor",
-   "stars": 1879,
-   "lang": "Python",
-   "desc": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interface."
+   "name": "sol1560/Captae",
+   "url": "https://github.com/sol1560/Captae",
+   "stars": 1653,
+   "lang": "Rust",
+   "desc": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants"
+  },
+  {
+   "name": "beautifulrem/tdl-next",
+   "url": "https://github.com/beautifulrem/tdl-next",
+   "stars": 1473,
+   "lang": "Rust",
+   "desc": "A fast, resumable Telegram downloader, uploader and exporter, written in Rust. Command-line tool and full-screen TUI."
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 188595,
+   "stars": 188751,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-11-29T18:03:39Z"
+   "pushed": "2026-12-01T19:18:13Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 159870,
+   "stars": 159987,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-11-27T16:00:01Z"
+   "pushed": "2026-12-01T20:14:42Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 157583,
+   "stars": 157778,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-11-30T07:02:03Z"
+   "pushed": "2026-12-01T19:17:23Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150182,
+   "stars": 150251,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-11-30T08:21:22Z"
+   "pushed": "2026-12-01T18:50:26Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 136721,
+   "stars": 136927,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-11-30T13:07:04Z"
+   "pushed": "2026-12-01T20:41:38Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 124584,
+   "stars": 124677,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-11-26T03:43:40Z"
@@ -270,47 +270,47 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 120774,
+   "stars": 121162,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-11-30T00:44:01Z"
+   "pushed": "2026-12-01T20:10:56Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 98662,
+   "stars": 98708,
    "lang": "",
    "desc": "A collection of MCP servers.",
-   "pushed": "2026-11-30T09:32:12Z"
+   "pushed": "2026-12-01T18:09:37Z"
   },
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 91326,
+   "stars": 91652,
    "lang": "TypeScript",
    "desc": "Never stop coding. Free MIT AI gateway: one endpoint, 375 providers (150+ free), 1,400+ models Kimi, Claude, GPT, Gemini, GLM, DeepSeek, MiniMax. Works with Cla",
-   "pushed": "2026-11-30T13:03:41Z"
+   "pushed": "2026-12-01T19:48:03Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 64179,
+   "stars": 64269,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-11-30T13:13:14Z"
+   "pushed": "2026-12-01T20:42:33Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 59090,
+   "stars": 59180,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-11-30T12:09:50Z"
+   "pushed": "2026-12-01T18:10:48Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 49361,
+   "stars": 49450,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
    "pushed": "2026-11-29T05:14:35Z"
@@ -318,7 +318,7 @@
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 32988,
+   "stars": 33005,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
    "pushed": "2026-11-16T21:54:55Z"
@@ -326,16 +326,16 @@
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7000,
+   "stars": 7035,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "AI",
-  "title": "RAG (Retrieval-Augmented Generation)",
-  "desc": "Retrieve relevant chunks from your own documents and feed them to the model as context before it answers. Less hallucination, and it works on private data.",
-  "link": "https://huggingface.co/learn"
+  "cat": "Data Science",
+  "title": "Data Leakage",
+  "desc": "When training data contains information that won't exist at prediction time — the model aces the test set and fails in production. Keep your train/test split time-aware.",
+  "link": "https://scikit-learn.org/stable/common_pitfalls.html"
  }
 }
