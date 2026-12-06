@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T11:40:32.735834+00:00",
+ "generated_at": "2026-12-06T11:37:31.944635+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,167 +62,167 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-   "url": "https://an.dywa.ng/ecc.html",
-   "points": 913,
-   "time": "2026-12-04T16:00:11Z"
+   "title": "Your Attention Costs $100k",
+   "url": "https://tornikeo.com/your-attention-costs-100k/",
+   "points": 1160,
+   "time": "2026-12-05T10:41:53Z"
   },
   {
-   "title": "My OpenAI Dot made a discovery without me asking",
-   "url": "https://echo.ls/dots-cwc/",
-   "points": 637,
-   "time": "2026-12-05T00:32:42Z"
+   "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+   "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+   "points": 1122,
+   "time": "2026-12-05T17:22:31Z"
   },
   {
-   "title": "Intellectual Debt After Generative AI",
-   "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-   "points": 595,
-   "time": "2026-12-04T07:24:44Z"
+   "title": "Owls in Towels",
+   "url": "https://owlsintowels.org/",
+   "points": 497,
+   "time": "2026-12-04T14:55:21Z"
   },
   {
-   "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-   "url": "https://cleanyour.tv",
-   "points": 537,
-   "time": "2026-12-04T15:44:29Z"
+   "title": "Mistral Vibe: The coding agent for chonky codebases",
+   "url": "https://mistral.ai/products/vibe/",
+   "points": 429,
+   "time": "2026-12-05T15:38:36Z"
   },
   {
-   "title": "Into which trinitarian heresy hath ye fallen?",
-   "url": "https://blesswrong.com",
-   "points": 504,
-   "time": "2026-12-04T17:48:54Z"
+   "title": "The bitter lesson for agent memory",
+   "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+   "points": 360,
+   "time": "2026-12-06T00:06:28Z"
   },
   {
-   "title": "Claude still falls for old jailbreak exploits",
-   "url": "https://spectrum.ieee.org/anthropic-ipo-security",
-   "points": 370,
-   "time": "2026-12-04T18:03:19Z"
+   "title": "Yes, P-256 is probably cooked",
+   "url": "https://www.int08h.com/post/how-cooked-are-your-keys/",
+   "points": 338,
+   "time": "2026-12-05T17:37:21Z"
   }
  ],
  "models": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
-   "downloads": 63617,
-   "likes": 4717
+   "downloads": 102783,
+   "likes": 5484
   },
   {
    "id": "Amazon-FMR/Ergo",
    "pipeline": "text-generation",
-   "downloads": 20274,
-   "likes": 2292
-  },
-  {
-   "id": "baidu/Unlimited-SVG",
-   "pipeline": "image-text-to-text",
-   "downloads": 24016,
-   "likes": 1857
+   "downloads": 22534,
+   "likes": 2426
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 7423061,
-   "likes": 1580
+   "downloads": 11246009,
+   "likes": 1948
+  },
+  {
+   "id": "baidu/Unlimited-SVG",
+   "pipeline": "image-text-to-text",
+   "downloads": 25432,
+   "likes": 2394
   },
   {
    "id": "thinkingmachines/Inkling-2-Mini",
    "pipeline": "image-text-to-text",
-   "downloads": 335645,
-   "likes": 3959
-  },
-  {
-   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
-   "pipeline": "text-generation",
-   "downloads": 1100607,
-   "likes": 1252
-  },
-  {
-   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
-   "pipeline": "image-to-image",
-   "downloads": 9381,
-   "likes": 732
+   "downloads": 350195,
+   "likes": 3999
   },
   {
    "id": "ibm-granite/granite-docling-v2-2b",
    "pipeline": "image-text-to-text",
-   "downloads": 10472,
-   "likes": 518
+   "downloads": 12872,
+   "likes": 595
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "pipeline": "image-text-to-text",
+   "downloads": 1876298,
+   "likes": 831
+  },
+  {
+   "id": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "pipeline": "text-generation",
+   "downloads": 1163594,
+   "likes": 1317
   },
   {
    "id": "google/cellgemma-e4b",
    "pipeline": "text-generation",
-   "downloads": 12619,
-   "likes": 530
+   "downloads": 14517,
+   "likes": 607
   },
   {
-   "id": "Qwen/Qwen4-35B-A3B-FP8",
-   "pipeline": "image-text-to-text",
-   "downloads": 36015,
-   "likes": 462
+   "id": "kandinskylab/Kandinsky-ImageSR-2.0",
+   "pipeline": "image-to-image",
+   "downloads": 10023,
+   "likes": 806
   }
  ],
  "trending": [
   {
    "name": "wrong-nebula/forma",
    "url": "https://github.com/wrong-nebula/forma",
-   "stars": 8544,
+   "stars": 10615,
    "lang": "Rust",
    "desc": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server"
   },
   {
    "name": "mxhm11cr/WSM",
    "url": "https://github.com/mxhm11cr/WSM",
-   "stars": 3479,
+   "stars": 4006,
    "lang": "C++",
    "desc": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows."
   },
   {
+   "name": "gamingwithhomie/larp",
+   "url": "https://github.com/gamingwithhomie/larp",
+   "stars": 3730,
+   "lang": "HLSL",
+   "desc": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets"
+  },
+  {
+   "name": "openai/mcpfs",
+   "url": "https://github.com/openai/mcpfs",
+   "stars": 2171,
+   "lang": "Rust",
+   "desc": "MCP Filesystem Tools"
+  },
+  {
    "name": "luka0x12/Lyra",
    "url": "https://github.com/luka0x12/Lyra",
-   "stars": 1563,
+   "stars": 1679,
    "lang": "Python",
    "desc": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the full pretraining, SFT"
   },
   {
+   "name": "rinbayconra1977/mit-institute-free-ai-api",
+   "url": "https://github.com/rinbayconra1977/mit-institute-free-ai-api",
+   "stars": 1332,
+   "lang": "",
+   "desc": "Massachusetts Institute of Technology - Institute of AI. Free AI API: all top models (Claude, GPT, GLM) via one OpenAI-compatible endpoint. "
+  },
+  {
+   "name": "okimesem1983/blender-ai-mcp-addon",
+   "url": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+   "stars": 1312,
+   "lang": "",
+   "desc": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, Op"
+  },
+  {
    "name": "paipiange/uncensored-nsfw-ai-zh",
    "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh",
-   "stars": 1238,
+   "stars": 1276,
    "lang": "HTML",
    "desc": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）"
-  },
-  {
-   "name": "Wangdev0/ebti",
-   "url": "https://github.com/Wangdev0/ebti",
-   "stars": 1162,
-   "lang": "TypeScript",
-   "desc": "Open-source market event engine. Solana, Robinhood Chain, and file imports become one record: who, action, asset, time, and a proof you can "
-  },
-  {
-   "name": "EchoStretch/kstuff-ng",
-   "url": "https://github.com/EchoStretch/kstuff-ng",
-   "stars": 1137,
-   "lang": "C",
-   "desc": ""
-  },
-  {
-   "name": "Futureppo/fuck_baidunetdisk",
-   "url": "https://github.com/Futureppo/fuck_baidunetdisk",
-   "stars": 1024,
-   "lang": "Go",
-   "desc": "去你妈的限速，百度网盘不限速下载！"
-  },
-  {
-   "name": "MiniMax-AI/MiniMax-M4",
-   "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-   "stars": 977,
-   "lang": "",
-   "desc": ""
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 189185,
+   "stars": 189324,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
    "pushed": "2026-12-05T03:00:09Z"
@@ -230,55 +230,55 @@
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 160277,
+   "stars": 160349,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-12-05T05:14:34Z"
+   "pushed": "2026-12-06T09:06:18Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 158173,
+   "stars": 158283,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-12-05T08:17:36Z"
+   "pushed": "2026-12-06T02:48:28Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150407,
+   "stars": 150443,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-12-05T08:35:12Z"
+   "pushed": "2026-12-06T08:50:57Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 137390,
+   "stars": 137816,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-12-05T11:21:13Z"
+   "pushed": "2026-12-06T11:03:07Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 124888,
+   "stars": 124951,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
-   "pushed": "2026-12-05T09:06:35Z"
+   "pushed": "2026-12-06T06:39:21Z"
   },
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 121810,
+   "stars": 121929,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-12-05T02:00:14Z"
+   "pushed": "2026-12-06T04:29:30Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 98833,
+   "stars": 98874,
    "lang": "",
    "desc": "A collection of MCP servers.",
    "pushed": "2026-12-03T18:56:53Z"
@@ -286,39 +286,39 @@
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 92321,
+   "stars": 92504,
    "lang": "TypeScript",
-   "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 375 providers and 1,400+ models, with smart routing, quota-aware fallback,",
-   "pushed": "2026-12-05T11:30:37Z"
+   "desc": "OmniRoute is a free, open-source (MIT) AI gateway: one OpenAI-compatible endpoint for 412 providers and 1,430+ models, with smart routing, quota-aware fallback,",
+   "pushed": "2026-12-06T11:37:29Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 64522,
+   "stars": 64583,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-12-05T11:40:13Z"
+   "pushed": "2026-12-06T11:35:46Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 59410,
+   "stars": 59479,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-12-05T09:06:33Z"
+   "pushed": "2026-12-06T09:06:41Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 49622,
+   "stars": 49683,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-12-05T05:43:07Z"
+   "pushed": "2026-12-05T21:14:26Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 33048,
+   "stars": 33052,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
    "pushed": "2026-11-16T21:54:55Z"
@@ -326,16 +326,16 @@
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7117,
+   "stars": 7158,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "Data Science",
-  "title": "A/B Testing",
-  "desc": "Randomly split users between two versions and compare them statistically. Never call a winner without understanding p-values and sample size.",
-  "link": "https://en.wikipedia.org/wiki/A/B_testing"
+  "cat": "Dev",
+  "title": "Event-Driven Architecture",
+  "desc": "Services publish and subscribe to events (Kafka, RabbitMQ) instead of calling each other directly. You gain loose coupling; debugging and ordering get harder.",
+  "link": "https://martinfowler.com/articles/201701-event-driven.html"
  }
 }
