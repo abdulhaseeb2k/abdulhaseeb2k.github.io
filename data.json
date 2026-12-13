@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T17:54:28.546231+00:00",
+ "generated_at": "2026-12-13T17:14:52.849565+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,207 +62,207 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "GPT-6.3 Astra",
-   "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-   "points": 1661,
-   "time": "2026-12-11T18:57:48Z"
-  },
-  {
-   "title": "Search smuggling: AI rigs its research to prove its point",
-   "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-   "points": 534,
-   "time": "2026-12-12T06:09:21Z"
-  },
-  {
-   "title": "Portable Markdown – A PDF Alternative",
-   "url": "https://portablemarkdown.com",
-   "points": 517,
-   "time": "2026-12-11T21:32:56Z"
-  },
-  {
-   "title": "A Statement from Cryptography Researchers",
-   "url": "https://cryptography-letter.ai",
-   "points": 517,
-   "time": "2026-12-11T13:13:34Z"
-  },
-  {
    "title": "How Diplomats See the World",
    "url": "https://asteriskmag.com/issues/15/how-diplomats-see-the-world",
-   "points": 502,
+   "points": 831,
    "time": "2026-12-12T01:09:04Z"
   },
   {
-   "title": "Detecting unreported random number generation in scientific papers",
-   "url": "https://moreisdifferent.blog/p/detecting-random-number-generator",
-   "points": 445,
-   "time": "2026-12-11T21:40:53Z"
+   "title": "I found re-used images in Alzheimer's papers",
+   "url": "https://science.caseyhandmer.com/alzheimers/",
+   "points": 641,
+   "time": "2026-12-12T21:44:48Z"
+  },
+  {
+   "title": "The abc conjecture [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+   "points": 597,
+   "time": "2026-12-12T18:11:14Z"
+  },
+  {
+   "title": "The extended Riemann hypothesis",
+   "url": "https://math.mit.edu/~drew/erh/",
+   "points": 441,
+   "time": "2026-12-12T22:48:46Z"
+  },
+  {
+   "title": "Ask HN: What are you optimistic about?",
+   "url": "https://news.ycombinator.com/item?id=50872798",
+   "points": 425,
+   "time": "2026-12-13T04:16:47Z"
+  },
+  {
+   "title": "Cat Petting Simulator",
+   "url": "https://pet-the-cat.pages.dev/",
+   "points": 419,
+   "time": "2026-12-12T20:19:27Z"
   }
  ],
  "models": [
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
-   "downloads": 269386,
-   "likes": 8801
+   "downloads": 290818,
+   "likes": 9156
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 3618347,
-   "likes": 1890
+   "downloads": 4099129,
+   "likes": 2022
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 26277564,
-   "likes": 3538
+   "downloads": 28462711,
+   "likes": 3688
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 8804525,
-   "likes": 3195
+   "downloads": 10046735,
+   "likes": 3390
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev",
    "pipeline": "image-to-image",
-   "downloads": 5285,
-   "likes": 883
+   "downloads": 6432,
+   "likes": 971
   },
   {
    "id": "CohereLabs/cohere-transcribe-2.0",
    "pipeline": "automatic-speech-recognition",
-   "downloads": 23495,
-   "likes": 898
-  },
-  {
-   "id": "baidu/Unlimited-SVG",
-   "pipeline": "image-text-to-text",
-   "downloads": 38963,
-   "likes": 3186
+   "downloads": 26424,
+   "likes": 936
   },
   {
    "id": "Nanbeige/Nanbeige4.3-3B",
    "pipeline": "text-generation",
-   "downloads": 8899,
-   "likes": 1182
+   "downloads": 10420,
+   "likes": 1251
+  },
+  {
+   "id": "ACE-Music/ACE-Music-V1-Flash",
+   "pipeline": "text-to-audio",
+   "downloads": 3428,
+   "likes": 529
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "pipeline": "image-to-image",
-   "downloads": 226219,
-   "likes": 688
+   "downloads": 267159,
+   "likes": 780
   },
   {
-   "id": "Amazon-FMR/Ergo",
-   "pipeline": "text-generation",
-   "downloads": 48112,
-   "likes": 3071
+   "id": "baidu/Unlimited-SVG",
+   "pipeline": "image-text-to-text",
+   "downloads": 40463,
+   "likes": 3218
   }
  ],
  "trending": [
   {
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
-   "stars": 9777,
+   "stars": 11248,
    "lang": "C++",
    "desc": "Open an app. You're in iOS."
   },
   {
-   "name": "HKUDS/Game-Anything",
-   "url": "https://github.com/HKUDS/Game-Anything",
-   "stars": 6443,
-   "lang": "JavaScript",
-   "desc": "Game-Anything: Play Games. Learn Anything"
-  },
-  {
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
-   "stars": 5615,
+   "stars": 6126,
    "lang": "Python",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla"
   },
   {
-   "name": "skuza-oss/vodka",
-   "url": "https://github.com/skuza-oss/vodka",
-   "stars": 5165,
-   "lang": "HLSL",
-   "desc": "VODKA — high-performance Windows D3D12 Xbox Series compatibility layer and desktop launcher by skuza. Community: https://fluxer.gg/KWtkSeP9"
-  },
-  {
    "name": "RitOnchain/awesome-claude-trading",
    "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "stars": 4409,
+   "stars": 4499,
    "lang": "Python",
    "desc": "Curated list of awesome Claude trading resources."
   },
   {
    "name": "51bodila/quant-trading-math",
    "url": "https://github.com/51bodila/quant-trading-math",
-   "stars": 3637,
+   "stars": 3747,
    "lang": "Python",
    "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included"
   },
   {
-   "name": "Misakago/langcore-live2d-studio",
-   "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "stars": 2860,
-   "lang": "TypeScript",
-   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & "
+   "name": "anshpay/simbox",
+   "url": "https://github.com/anshpay/simbox",
+   "stars": 3085,
+   "lang": "Python",
+   "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms"
   },
   {
    "name": "QwenLM/Qwen-SVG",
    "url": "https://github.com/QwenLM/Qwen-SVG",
-   "stars": 2858,
+   "stars": 3068,
    "lang": "",
    "desc": ""
+  },
+  {
+   "name": "Misakago/langcore-live2d-studio",
+   "url": "https://github.com/Misakago/langcore-live2d-studio",
+   "stars": 3055,
+   "lang": "TypeScript",
+   "desc": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & "
+  },
+  {
+   "name": "sai2fast/zword",
+   "url": "https://github.com/sai2fast/zword",
+   "stars": 2748,
+   "lang": "Rust",
+   "desc": "The reverse engineering engine built for AI agents. Decompile whole binaries in seconds; every answer is backed by the original bytes."
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 189965,
+   "stars": 190093,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-12-12T10:26:14Z"
+   "pushed": "2026-12-13T08:14:30Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 160899,
+   "stars": 160966,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-12-12T12:46:38Z"
+   "pushed": "2026-12-13T11:48:25Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 159065,
+   "stars": 159157,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-12-12T01:35:26Z"
+   "pushed": "2026-12-13T09:45:04Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150704,
+   "stars": 150737,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-12-12T09:23:13Z"
+   "pushed": "2026-12-13T15:55:11Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 138955,
+   "stars": 139111,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-12-12T17:17:50Z"
+   "pushed": "2026-12-13T17:00:56Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 125264,
+   "stars": 125332,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-12-12T07:47:11Z"
@@ -270,55 +270,55 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 122687,
+   "stars": 122773,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-12-12T17:52:23Z"
+   "pushed": "2026-12-13T17:00:06Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 99096,
+   "stars": 99133,
    "lang": "",
    "desc": "A collection of MCP servers.",
-   "pushed": "2026-12-11T20:39:44Z"
+   "pushed": "2026-12-13T12:11:31Z"
   },
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 93670,
+   "stars": 93861,
    "lang": "TypeScript",
    "desc": "~11.8B free tokens a month. 423 providers, 66 with free access. 284 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
-   "pushed": "2026-12-12T12:59:43Z"
+   "pushed": "2026-12-13T17:09:04Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 64998,
+   "stars": 65030,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-12-12T17:53:43Z"
+   "pushed": "2026-12-13T17:13:28Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 59908,
+   "stars": 59959,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-12-12T15:05:55Z"
+   "pushed": "2026-12-13T15:06:14Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 49950,
+   "stars": 49976,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-12-12T17:38:34Z"
+   "pushed": "2026-12-12T21:38:54Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 33142,
+   "stars": 33156,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
    "pushed": "2026-11-16T21:54:55Z"
@@ -326,16 +326,16 @@
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7434,
+   "stars": 7460,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "AI",
-  "title": "Fine-tuning vs RAG",
-  "desc": "Fine-tuning changes a model's behavior and style; RAG gives it new knowledge. Use RAG for facts, fine-tuning for tone/format — combining both is common.",
-  "link": "https://huggingface.co/docs/transformers/training"
+  "cat": "Data Science",
+  "title": "Embeddings",
+  "desc": "Converting text or images into vectors of numbers where similar things end up close together. Semantic search, RAG, and recommendations all run on this.",
+  "link": "https://huggingface.co/blog/getting-started-with-embeddings"
  }
 }
