@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T18:50:56.864463+00:00",
+ "generated_at": "2026-12-15T22:50:16.469237+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,207 +62,207 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
-   "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
-   "points": 1429,
-   "time": "2026-12-14T11:52:31Z"
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "points": 1522,
+   "time": "2026-12-15T16:03:32Z"
   },
   {
-   "title": "DeepSeek-v4.1-Flash-1214",
-   "url": "https://api-docs.deepseek.com/zh-cn/updates/",
-   "points": 1389,
-   "time": "2026-12-14T12:40:17Z"
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "points": 500,
+   "time": "2026-12-15T15:26:14Z"
   },
   {
-   "title": "Google Antigravity CLI: 287 GB written in ~3.5h for a 25 MB background task log",
-   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641",
-   "points": 383,
-   "time": "2026-12-14T10:40:24Z"
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "points": 488,
+   "time": "2026-12-15T11:35:41Z"
   },
   {
-   "title": "HashiCorp HCP Terraform is still down after the weekend",
-   "url": "https://status.hashicorp.com",
-   "points": 363,
-   "time": "2026-12-14T12:58:59Z"
+   "title": "OpenPilot 1.0",
+   "url": "https://blog.comma.ai/openpilot1.0/",
+   "points": 413,
+   "time": "2026-12-15T19:14:36Z"
   },
   {
-   "title": "Ask HN: How do you deal with AI anxiety?",
-   "url": "https://news.ycombinator.com/item?id=50890747",
-   "points": 359,
-   "time": "2026-12-14T14:50:12Z"
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "points": 265,
+   "time": "2026-12-15T14:53:47Z"
   },
   {
-   "title": "Service Degradation on Microsoft 365",
-   "url": "https://status.cloud.microsoft/#2026-12-14",
-   "points": 180,
-   "time": "2026-12-14T15:21:29Z"
+   "title": "ZRuby: A Ruby Implementation in Zig",
+   "url": "https://github.com/tenderlove/zruby",
+   "points": 173,
+   "time": "2026-12-15T15:31:05Z"
   }
  ],
  "models": [
   {
-   "id": "Qwen/Qwen4-35B-A3B",
-   "pipeline": "image-text-to-text",
-   "downloads": 313071,
-   "likes": 9516
-  },
-  {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "pipeline": "image-text-to-text",
-   "downloads": 0,
-   "likes": 1614
+   "downloads": 22018,
+   "likes": 2809
+  },
+  {
+   "id": "Qwen/Qwen4-35B-A3B",
+   "pipeline": "image-text-to-text",
+   "downloads": 331870,
+   "likes": 9907
   },
   {
    "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 11152849,
-   "likes": 3560
-  },
-  {
-   "id": "unsloth/Qwen4-35B-A3B-GGUF",
-   "pipeline": "image-text-to-text",
-   "downloads": 30442817,
-   "likes": 3832
-  },
-  {
-   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
-   "pipeline": "image-text-to-text",
-   "downloads": 4500767,
-   "likes": 2136
+   "downloads": 12116254,
+   "likes": 3823
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev",
    "pipeline": "image-to-image",
-   "downloads": 7358,
-   "likes": 1066
+   "downloads": 7989,
+   "likes": 1190
   },
   {
-   "id": "Nanbeige/Nanbeige4.3-3B",
-   "pipeline": "text-generation",
-   "downloads": 12974,
-   "likes": 1483
+   "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+   "pipeline": "image-text-to-text",
+   "downloads": 4766974,
+   "likes": 2257
+  },
+  {
+   "id": "unsloth/Qwen4-35B-A3B-GGUF",
+   "pipeline": "image-text-to-text",
+   "downloads": 31858394,
+   "likes": 4002
   },
   {
    "id": "ACE-Music/ACE-Music-V1-Flash",
    "pipeline": "text-to-audio",
-   "downloads": 5367,
-   "likes": 684
+   "downloads": 6745,
+   "likes": 849
   },
   {
-   "id": "CohereLabs/cohere-transcribe-2.0",
-   "pipeline": "automatic-speech-recognition",
-   "downloads": 29947,
-   "likes": 1001
+   "id": "Nanbeige/Nanbeige4.3-3B",
+   "pipeline": "text-generation",
+   "downloads": 14787,
+   "likes": 1572
   },
   {
    "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
    "pipeline": "image-to-image",
-   "downloads": 352488,
-   "likes": 867
+   "downloads": 384341,
+   "likes": 1018
+  },
+  {
+   "id": "ukisai/Swift-Qwen4-35B-A3B",
+   "pipeline": "image-text-to-text",
+   "downloads": 4050,
+   "likes": 556
   }
  ],
  "trending": [
   {
    "name": "tiann/iDroid",
    "url": "https://github.com/tiann/iDroid",
-   "stars": 12832,
+   "stars": 13924,
    "lang": "C++",
    "desc": "Open an app. You're in iOS."
   },
   {
    "name": "51bodila/all-uncensored-ai",
    "url": "https://github.com/51bodila/all-uncensored-ai",
-   "stars": 6611,
+   "stars": 6997,
    "lang": "Python",
    "desc": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Olla"
   },
   {
-   "name": "RitOnchain/awesome-claude-trading",
-   "url": "https://github.com/RitOnchain/awesome-claude-trading",
-   "stars": 4567,
+   "name": "walidboulanouar/freefall",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "stars": 6089,
    "lang": "Python",
-   "desc": "Curated list of awesome Claude trading resources."
+   "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
    "name": "51bodila/quant-trading-math",
    "url": "https://github.com/51bodila/quant-trading-math",
-   "stars": 3881,
+   "stars": 3987,
    "lang": "Python",
    "desc": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Interview questions included"
   },
   {
-   "name": "anshpay/simbox",
-   "url": "https://github.com/anshpay/simbox",
-   "stars": 3318,
-   "lang": "Python",
-   "desc": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/XCTest dev, and 316ms"
-  },
-  {
    "name": "Misakago/langcore-live2d-studio",
    "url": "https://github.com/Misakago/langcore-live2d-studio",
-   "stars": 3282,
+   "stars": 3432,
    "lang": "TypeScript",
    "desc": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台"
   },
   {
-   "name": "QwenLM/Qwen-SVG",
-   "url": "https://github.com/QwenLM/Qwen-SVG",
-   "stars": 3230,
-   "lang": "",
-   "desc": ""
-  },
-  {
    "name": "RitOnchain/awesome-free-ai-apis",
    "url": "https://github.com/RitOnchain/awesome-free-ai-apis",
-   "stars": 2827,
+   "stars": 2955,
    "lang": "Python",
    "desc": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month."
+  },
+  {
+   "name": "ACE-Music/ACE-Music-V1-Flash",
+   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
+   "stars": 2691,
+   "lang": "Python",
+   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"
+  },
+  {
+   "name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "stars": 2057,
+   "lang": "",
+   "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 190228,
+   "stars": 190286,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-12-13T19:51:45Z"
+   "pushed": "2026-12-15T22:47:25Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 161068,
+   "stars": 161165,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-12-14T18:50:59Z"
+   "pushed": "2026-12-15T22:30:46Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 159272,
+   "stars": 159384,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-12-14T16:55:57Z"
+   "pushed": "2026-12-15T22:26:33Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150797,
+   "stars": 150832,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-12-14T18:51:07Z"
+   "pushed": "2026-12-15T19:21:22Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 139251,
+   "stars": 139307,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-12-14T18:50:10Z"
+   "pushed": "2026-12-15T22:42:41Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 125402,
+   "stars": 125465,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-12-12T07:47:11Z"
@@ -270,15 +270,15 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 122904,
+   "stars": 123025,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-12-14T18:43:51Z"
+   "pushed": "2026-12-15T22:49:57Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 99175,
+   "stars": 99219,
    "lang": "",
    "desc": "A collection of MCP servers.",
    "pushed": "2026-12-14T13:08:38Z"
@@ -286,56 +286,56 @@
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 94063,
+   "stars": 94284,
    "lang": "TypeScript",
-   "desc": "~11.8B free tokens a month. 505 providers, 76 with free access. 297 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
-   "pushed": "2026-12-14T18:48:14Z"
+   "desc": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
+   "pushed": "2026-12-15T22:39:57Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 65108,
+   "stars": 65092,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-12-14T18:50:39Z"
+   "pushed": "2026-12-15T22:49:58Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 60026,
+   "stars": 60095,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-12-14T18:08:19Z"
+   "pushed": "2026-12-15T21:06:42Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 50015,
+   "stars": 50050,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-12-14T18:16:42Z"
+   "pushed": "2026-12-15T17:20:38Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 33170,
+   "stars": 33181,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
-   "pushed": "2026-11-16T21:54:55Z"
+   "pushed": "2026-12-15T21:09:58Z"
   },
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7477,
+   "stars": 7503,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "Dev",
-  "title": "CI/CD",
-  "desc": "Automatic tests on every commit (CI) and automatic deployment (CD). GitHub Actions is exactly this — this very site now updates daily through it!",
-  "link": "https://docs.github.com/en/actions"
+  "cat": "Security",
+  "title": "SSRF (Server-Side Request Forgery)",
+  "desc": "An attacker makes your server hit internal URLs (cloud metadata, internal APIs). Validate URL inputs and block internal IP ranges.",
+  "link": "https://owasp.org/www-community/attacks/Server_Side_Request_Forgery"
  }
 }
