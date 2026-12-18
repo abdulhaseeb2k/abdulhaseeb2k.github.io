@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T09:28:47.835258+00:00",
+ "generated_at": "2026-12-18T09:19:22.882861+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,207 +62,207 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "The end of Anna's Archive",
-   "url": "https://annas-archive.gl/",
-   "points": 3147,
-   "time": "2026-12-16T18:58:40Z"
-  },
-  {
-   "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-   "url": "https://news.ycombinator.com/item?id=50927980",
-   "points": 1504,
-   "time": "2026-12-16T23:44:46Z"
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "points": 2753,
+   "time": "2026-12-16T18:53:47Z"
   },
   {
    "title": "Own Your Phone",
    "url": "https://www.ownyourphone.org/",
-   "points": 1204,
+   "points": 1817,
    "time": "2026-12-16T19:58:25Z"
   },
   {
-   "title": "Gemini Titanium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
-   "points": 704,
-   "time": "2026-12-16T16:03:28Z"
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "points": 1479,
+   "time": "2026-12-17T14:24:52Z"
   },
   {
-   "title": "Opensky – Open-source alternative to OpenAI Skydive",
-   "url": "https://github.com/saadkamal/opensky",
-   "points": 518,
-   "time": "2026-12-16T15:19:06Z"
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "points": 1339,
+   "time": "2026-12-17T18:33:57Z"
   },
   {
-   "title": "AI undermines decades of research on effective problem solving",
-   "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
-   "points": 501,
-   "time": "2026-12-16T16:23:17Z"
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "points": 921,
+   "time": "2026-12-17T15:01:06Z"
+  },
+  {
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "points": 706,
+   "time": "2026-12-17T14:24:41Z"
   }
  ],
  "models": [
   {
    "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "pipeline": "image-text-to-text",
-   "downloads": 44508,
-   "likes": 3390
+   "downloads": 66827,
+   "likes": 3698
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
-   "downloads": 355962,
-   "likes": 10252
+   "downloads": 378565,
+   "likes": 10515
   },
   {
-   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
-   "pipeline": "image-text-to-text",
-   "downloads": 13017502,
-   "likes": 4094
+   "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+   "pipeline": "",
+   "downloads": 0,
+   "likes": 1094
   },
   {
    "id": "ACE-Music/ACE-Music-V1-Flash",
    "pipeline": "text-to-audio",
-   "downloads": 7849,
-   "likes": 1020
+   "downloads": 9008,
+   "likes": 1113
   },
   {
    "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 5044120,
-   "likes": 2396
+   "downloads": 5480647,
+   "likes": 2481
+  },
+  {
+   "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+   "pipeline": "image-text-to-text",
+   "downloads": 13846172,
+   "likes": 4253
   },
   {
    "id": "unsloth/Qwen4-35B-A3B-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 33426285,
-   "likes": 4169
-  },
-  {
-   "id": "ideogram-ai/Ideogram-4.6-dev",
-   "pipeline": "image-to-image",
-   "downloads": 8624,
-   "likes": 1323
-  },
-  {
-   "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
-   "pipeline": "image-to-image",
-   "downloads": 409761,
-   "likes": 1167
+   "downloads": 34959868,
+   "likes": 4297
   },
   {
    "id": "ukisai/Swift-Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
-   "downloads": 4901,
-   "likes": 637
+   "downloads": 5602,
+   "likes": 701
   },
   {
-   "id": "SteelmanLabs/Dexter-1-0.8B",
-   "pipeline": "robotics",
-   "downloads": 2962,
-   "likes": 582
+   "id": "ideogram-ai/Ideogram-4.6-dev-Comfy",
+   "pipeline": "image-to-image",
+   "downloads": 431816,
+   "likes": 1271
+  },
+  {
+   "id": "ideogram-ai/Ideogram-4.6-dev",
+   "pipeline": "image-to-image",
+   "downloads": 9175,
+   "likes": 1366
   }
  ],
  "trending": [
   {
    "name": "walidboulanouar/freefall",
    "url": "https://github.com/walidboulanouar/freefall",
-   "stars": 22081,
+   "stars": 27856,
    "lang": "Python",
    "desc": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model."
   },
   {
    "name": "saadkamal/opensky",
    "url": "https://github.com/saadkamal/opensky",
-   "stars": 3855,
+   "stars": 5201,
    "lang": "JavaScript",
    "desc": "The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemin"
   },
   {
-   "name": "ACE-Music/ACE-Music-V1-Flash",
-   "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash",
-   "stars": 3626,
-   "lang": "Python",
-   "desc": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model, a DiT and an audio"
-  },
-  {
-   "name": "anomalyco/blood",
-   "url": "https://github.com/anomalyco/blood",
-   "stars": 2302,
-   "lang": "",
-   "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
-  },
-  {
-   "name": "lostfnm/hotd0g",
-   "url": "https://github.com/lostfnm/hotd0g",
-   "stars": 2209,
-   "lang": "Objective-C",
-   "desc": ""
-  },
-  {
-   "name": "petergpt/cpp-3d-styles",
-   "url": "https://github.com/petergpt/cpp-3d-styles",
-   "stars": 2145,
-   "lang": "C++",
-   "desc": "Explore 630 animation styles and 15 longer films. Find a look, study a shot and adapt the C++ to a new scene."
-  },
-  {
    "name": "lymvista/DeskDive",
    "url": "https://github.com/lymvista/DeskDive",
-   "stars": 1663,
+   "stars": 2558,
    "lang": "Rust",
    "desc": "Open-source ~17 MB Rust alternative to OpenAI Skydive for Linux, Windows & macOS. <6 ms capture, DeepSeek / Gemini Live / Ollama / any model"
   },
   {
+   "name": "anomalyco/blood",
+   "url": "https://github.com/anomalyco/blood",
+   "stars": 2419,
+   "lang": "",
+   "desc": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler."
+  },
+  {
+   "name": "SirilLM/siri-llm",
+   "url": "https://github.com/SirilLM/siri-llm",
+   "stars": 1855,
+   "lang": "JavaScript",
+   "desc": "Siri 大模型：把 Siri 的通用问答和画图改成你自己的大模型"
+  },
+  {
+   "name": "azakhary/humanoit",
+   "url": "https://github.com/azakhary/humanoit",
+   "stars": 1836,
+   "lang": "JavaScript",
+   "desc": "Open-source 3D character editor for body and face sculpting, strand-based hair grooming, garment design and animation."
+  },
+  {
    "name": "huami1314/Facet",
    "url": "https://github.com/huami1314/Facet",
-   "stars": 1212,
+   "stars": 1298,
    "lang": "Swift",
    "desc": "iOS Wallet card face, status bar & system customization utility (iOS 16.0–27.3 RC)"
+  },
+  {
+   "name": "nexu-io/opentv",
+   "url": "https://github.com/nexu-io/opentv",
+   "stars": 1268,
+   "lang": "TypeScript",
+   "desc": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for"
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 190444,
+   "stars": 190574,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-12-17T08:41:47Z"
+   "pushed": "2026-12-18T09:06:57Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 161308,
+   "stars": 161402,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-12-17T09:10:46Z"
+   "pushed": "2026-12-18T08:41:12Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 159497,
+   "stars": 159561,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-12-17T05:54:42Z"
+   "pushed": "2026-12-18T09:05:31Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 150895,
+   "stars": 150937,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-12-17T09:18:36Z"
+   "pushed": "2026-12-18T08:09:24Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 139494,
+   "stars": 139683,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-12-17T09:05:36Z"
+   "pushed": "2026-12-18T09:18:40Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 125561,
+   "stars": 125605,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-12-17T03:46:37Z"
@@ -270,15 +270,15 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 123183,
+   "stars": 123286,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-12-17T09:27:36Z"
+   "pushed": "2026-12-18T09:16:39Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 99293,
+   "stars": 99327,
    "lang": "",
    "desc": "A collection of MCP servers.",
    "pushed": "2026-12-16T21:59:06Z"
@@ -286,56 +286,56 @@
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 94567,
+   "stars": 94753,
    "lang": "TypeScript",
    "desc": "~11.8B free tokens a month. 516 providers, 78 with free access. 304 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
-   "pushed": "2026-12-17T06:54:20Z"
+   "pushed": "2026-12-18T09:15:24Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 65189,
+   "stars": 65267,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-12-17T09:28:30Z"
+   "pushed": "2026-12-18T09:19:10Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 60190,
+   "stars": 60268,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-12-17T09:06:28Z"
+   "pushed": "2026-12-18T09:05:56Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 50102,
+   "stars": 50132,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-12-16T17:22:00Z"
+   "pushed": "2026-12-18T04:13:42Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 33189,
+   "stars": 33204,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
-   "pushed": "2026-12-16T04:26:23Z"
+   "pushed": "2026-12-17T11:31:58Z"
   },
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7539,
+   "stars": 7563,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "Dev",
-  "title": "Database Indexing",
-  "desc": "Without an index, a query scans the whole table. The right index means milliseconds; the wrong one means minutes. Run EXPLAIN to see what your query is really doing.",
-  "link": "https://use-the-index-luke.com/"
+  "cat": "AI",
+  "title": "Mixture of Experts (MoE)",
+  "desc": "The model contains many small 'expert' networks; a router sends each token to only 1-2 of them. This is why models like DeepSeek and Mixtral stay fast despite being huge.",
+  "link": "https://huggingface.co/blog/moe"
  }
 }
