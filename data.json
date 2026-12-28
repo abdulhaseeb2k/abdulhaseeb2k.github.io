@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T09:58:18.714289+00:00",
+ "generated_at": "2026-12-28T11:02:19.814552+00:00",
  "ai_news": [
   {
    "title": "Show HN: Juggler – an open-source GUI coding agent, by the creator of JUCE",
@@ -62,207 +62,207 @@
  "dev_news": [],
  "hn_front": [
   {
-   "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
-   "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-   "points": 1032,
-   "time": "2026-12-26T16:19:19Z"
+   "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+   "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+   "points": 1537,
+   "time": "2026-12-28T02:32:15Z"
   },
   {
-   "title": "The bitter lesson of biology: Compute doesn’t always win",
-   "url": "https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology",
-   "points": 392,
-   "time": "2026-12-26T14:51:39Z"
+   "title": "Pulling up the ladder, locking down the future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "points": 1498,
+   "time": "2026-12-27T15:02:38Z"
   },
   {
-   "title": "Pill designed to remove radioactive metals well tolerated in first human trial",
-   "url": "https://www.michiganmedicine.org/health-lab/pill-designed-remove-radioactive-metals-well-tolerated-first-human-trial",
-   "points": 319,
-   "time": "2026-12-26T00:31:37Z"
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "points": 618,
+   "time": "2026-12-27T11:10:56Z"
   },
   {
-   "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
-   "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
-   "points": 303,
-   "time": "2026-12-26T20:01:22Z"
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "points": 579,
+   "time": "2026-12-27T16:51:00Z"
   },
   {
-   "title": "Roughly Here: Finds where you are from network delay alone",
-   "url": "https://roughlyhere.com/",
-   "points": 300,
-   "time": "2026-12-25T20:55:43Z"
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "points": 565,
+   "time": "2026-12-28T07:38:47Z"
   },
   {
-   "title": "Pebble mosaic found at the school where Aristotle taught Alexander the Great",
-   "url": "https://archaeologymag.com/2026/12/pebble-mosaic-found-at-the-school-mieza-greece/",
-   "points": 228,
-   "time": "2026-12-26T06:07:48Z"
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "points": 535,
+   "time": "2026-12-28T00:56:44Z"
   }
  ],
  "models": [
   {
-   "id": "meta-models/Muse-Glimmer-1.5-30B",
-   "pipeline": "image-text-to-text",
-   "downloads": 74938,
-   "likes": 2084
-  },
-  {
    "id": "zai-org/GLM-5.4",
    "pipeline": "text-generation",
-   "downloads": 11852,
-   "likes": 993
+   "downloads": 14124,
+   "likes": 1124
+  },
+  {
+   "id": "meta-models/Muse-Glimmer-1.5-30B",
+   "pipeline": "image-text-to-text",
+   "downloads": 83905,
+   "likes": 2229
   },
   {
    "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
    "pipeline": "image-text-to-text",
-   "downloads": 49818,
-   "likes": 2879
+   "downloads": 52407,
+   "likes": 2997
+  },
+  {
+   "id": "TelegramMessenger/TinyASR",
+   "pipeline": "automatic-speech-recognition",
+   "downloads": 0,
+   "likes": 823
   },
   {
    "id": "Qwen/Qwen4-35B-A3B",
    "pipeline": "image-text-to-text",
-   "downloads": 552260,
-   "likes": 11884
-  },
-  {
-   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
-   "pipeline": "image-text-to-text",
-   "downloads": 222338,
-   "likes": 5250
-  },
-  {
-   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-   "pipeline": "text-generation",
-   "downloads": 20602,
-   "likes": 1175
+   "downloads": 567520,
+   "likes": 12037
   },
   {
    "id": "FermionResearch/Neutrino-2",
    "pipeline": "text-generation",
-   "downloads": 8989,
-   "likes": 568
+   "downloads": 12050,
+   "likes": 655
   },
   {
-   "id": "unsloth/Muse-Glimmer-1.5-30B-GGUF",
+   "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
    "pipeline": "image-text-to-text",
-   "downloads": 3483991,
-   "likes": 1039
+   "downloads": 235891,
+   "likes": 5364
   },
   {
-   "id": "AtomicChat/Muse-Glimmer-1.5-30B-Uncensored-GGUF",
-   "pipeline": "image-text-to-text",
-   "downloads": 4087239,
-   "likes": 1203
+   "id": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "pipeline": "text-generation",
+   "downloads": 22136,
+   "likes": 1244
   },
   {
    "id": "ISTA-DASLab/Muse-Glimmer-1.5-30B-GSQ-RCO-GGUF",
    "pipeline": "image-text-to-text",
-   "downloads": 944453,
-   "likes": 545
+   "downloads": 1166392,
+   "likes": 607
+  },
+  {
+   "id": "tencent/Hy4.1-flash",
+   "pipeline": "image-text-to-text",
+   "downloads": 6320,
+   "likes": 489
   }
  ],
  "trending": [
   {
    "name": "fursonek/smooth",
    "url": "https://github.com/fursonek/smooth",
-   "stars": 7170,
+   "stars": 9816,
    "lang": "Rust",
    "desc": "A bar, home panel, Start and window switcher for Windows 11, written in Rust"
   },
   {
    "name": "yetone/alma",
    "url": "https://github.com/yetone/alma",
-   "stars": 6404,
+   "stars": 7461,
    "lang": "Go",
    "desc": "AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android"
   },
   {
-   "name": "21ar/open-ui",
-   "url": "https://github.com/21ar/open-ui",
-   "stars": 5108,
-   "lang": "Python",
-   "desc": "A curated collection of real-world UI interactions, motion patterns, and design guides for designers and developers."
-  },
-  {
    "name": "anomalyco/bloodshot",
    "url": "https://github.com/anomalyco/bloodshot",
-   "stars": 3562,
+   "stars": 5067,
    "lang": "C",
    "desc": "A code-first film studio written in Blood"
   },
   {
    "name": "context-dot-dev/blood-browser",
    "url": "https://github.com/context-dot-dev/blood-browser",
-   "stars": 2557,
+   "stars": 3763,
    "lang": "JavaScript",
    "desc": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file"
   },
   {
    "name": "arezoumarita2-spec/ai-image-video-generators-no-filter",
    "url": "https://github.com/arezoumarita2-spec/ai-image-video-generators-no-filter",
-   "stars": 2461,
+   "stars": 3201,
    "lang": "",
    "desc": "Compare AI image and video generators by quality, consistency and cost per result. Explore the tools and read full reviews at https://aicomp"
   },
   {
+   "name": "jualatikah/rob",
+   "url": "https://github.com/jualatikah/rob",
+   "stars": 2757,
+   "lang": "CSS",
+   "desc": ""
+  },
+  {
    "name": "User-fpj/-NSFW-AI-Image-Video-Generator",
    "url": "https://github.com/User-fpj/-NSFW-AI-Image-Video-Generator",
-   "stars": 1951,
+   "stars": 2615,
    "lang": "",
    "desc": " 2026 reviews and comparisons of AI companions, NSFW chat, and AI image and AI video generator platforms. Explore features, pricing, output "
   },
   {
-   "name": "jualatikah/rob",
-   "url": "https://github.com/jualatikah/rob",
-   "stars": 1714,
-   "lang": "CSS",
-   "desc": ""
+   "name": "LiteLoaderCC/LiteloaderCC",
+   "url": "https://github.com/LiteLoaderCC/LiteloaderCC",
+   "stars": 1954,
+   "lang": "JavaScript",
+   "desc": "轻量简洁的Claude Code桌面端插件框架，内置反检测插件。Fuck Claude! (╬▔皿▔)╯"
   }
  ],
  "famous_repos": [
   {
    "name": "ollama/ollama",
    "url": "https://github.com/ollama/ollama",
-   "stars": 191566,
+   "stars": 191682,
    "lang": "Go",
    "desc": "Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.",
-   "pushed": "2026-12-27T07:53:05Z"
+   "pushed": "2026-12-28T08:47:12Z"
   },
   {
    "name": "open-webui/open-webui",
    "url": "https://github.com/open-webui/open-webui",
-   "stars": 162220,
+   "stars": 162310,
    "lang": "Svelte",
    "desc": "User-friendly AI Interface (Supports Ollama, OpenAI API, ...)",
-   "pushed": "2026-12-25T03:42:03Z"
+   "pushed": "2026-12-28T05:40:37Z"
   },
   {
    "name": "anthropics/claude-code",
    "url": "https://github.com/anthropics/claude-code",
-   "stars": 160616,
+   "stars": 160760,
    "lang": "TypeScript",
    "desc": "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining c",
-   "pushed": "2026-12-27T01:34:58Z"
+   "pushed": "2026-12-28T01:05:32Z"
   },
   {
    "name": "langchain-ai/langchain",
    "url": "https://github.com/langchain-ai/langchain",
-   "stars": 151237,
+   "stars": 151284,
    "lang": "Python",
    "desc": "The agent engineering platform.",
-   "pushed": "2026-12-27T09:36:12Z"
+   "pushed": "2026-12-28T08:11:20Z"
   },
   {
    "name": "ggml-org/llama.cpp",
    "url": "https://github.com/ggml-org/llama.cpp",
-   "stars": 140910,
+   "stars": 141024,
    "lang": "C++",
    "desc": "LLM inference in C/C++",
-   "pushed": "2026-12-27T08:55:42Z"
+   "pushed": "2026-12-28T09:28:18Z"
   },
   {
    "name": "microsoft/generative-ai-for-beginners",
    "url": "https://github.com/microsoft/generative-ai-for-beginners",
-   "stars": 126062,
+   "stars": 126128,
    "lang": "Jupyter Notebook",
    "desc": "21 Lessons, Get Started Building with Generative AI ",
    "pushed": "2026-12-24T03:44:59Z"
@@ -270,15 +270,15 @@
   {
    "name": "thedotmack/claude-mem",
    "url": "https://github.com/thedotmack/claude-mem",
-   "stars": 124275,
+   "stars": 124387,
    "lang": "TypeScript",
    "desc": "Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and injects relevant context b",
-   "pushed": "2026-12-27T09:46:55Z"
+   "pushed": "2026-12-28T07:33:12Z"
   },
   {
    "name": "punkpeye/awesome-mcp-servers",
    "url": "https://github.com/punkpeye/awesome-mcp-servers",
-   "stars": 99632,
+   "stars": 99676,
    "lang": "",
    "desc": "A collection of MCP servers.",
    "pushed": "2026-12-23T01:38:15Z"
@@ -286,56 +286,56 @@
   {
    "name": "cheaper-inference/OmniRoute",
    "url": "https://github.com/cheaper-inference/OmniRoute",
-   "stars": 96834,
+   "stars": 97146,
    "lang": "TypeScript",
    "desc": "~11.8B free tokens a month. 541 providers, 78 with free access. 311 free models. One OpenAI-compatible endpoint. Smart routing, quota-aware fallback, caching, t",
-   "pushed": "2026-12-27T06:47:04Z"
+   "pushed": "2026-12-28T10:44:54Z"
   },
   {
    "name": "BerriAI/litellm",
    "url": "https://github.com/BerriAI/litellm",
-   "stars": 66210,
+   "stars": 66279,
    "lang": "Python",
    "desc": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and l",
-   "pushed": "2026-12-27T09:22:11Z"
+   "pushed": "2026-12-28T11:00:36Z"
   },
   {
    "name": "hesreallyhim/awesome-claude-code",
    "url": "https://github.com/hesreallyhim/awesome-claude-code",
-   "stars": 60856,
+   "stars": 60939,
    "lang": "Python",
    "desc": "A hand-picked collection of the finest of resources for the most awesome of agents, Claude Code, the undisputed champion of coding companions, from the unstoppa",
-   "pushed": "2026-12-27T09:05:43Z"
+   "pushed": "2026-12-28T09:08:34Z"
   },
   {
    "name": "DeusData/codebase-memory-mcp",
    "url": "https://github.com/DeusData/codebase-memory-mcp",
-   "stars": 50402,
+   "stars": 50424,
    "lang": "C",
    "desc": "Local code intelligence for developers and AI agents. Connect code, docs and infrastructure in a persistent graph, with CBM Lens, MCP tools, agent integrations ",
-   "pushed": "2026-12-26T05:43:31Z"
+   "pushed": "2026-12-27T14:14:26Z"
   },
   {
    "name": "tirth8205/code-review-graph",
    "url": "https://github.com/tirth8205/code-review-graph",
-   "stars": 33302,
+   "stars": 33317,
    "lang": "Python",
    "desc": "Local-first code intelligence graph for MCP and CLI. Builds a persistent map of your codebase so AI coding tools read only what matters, with benchmarked contex",
-   "pushed": "2026-12-22T05:43:01Z"
+   "pushed": "2026-12-27T15:56:44Z"
   },
   {
    "name": "WorldFlowAI/everything-claude-code",
    "url": "https://github.com/WorldFlowAI/everything-claude-code",
-   "stars": 7927,
+   "stars": 7963,
    "lang": "JavaScript",
    "desc": "Claude Code toolkit - agents, commands, skills, rules, and hooks for productive AI-assisted development",
    "pushed": "2026-01-23T12:42:00Z"
   }
  ],
  "concept": {
-  "cat": "Data Science",
-  "title": "A/B Testing",
-  "desc": "Randomly split users between two versions and compare them statistically. Never call a winner without understanding p-values and sample size.",
-  "link": "https://en.wikipedia.org/wiki/A/B_testing"
+  "cat": "Dev",
+  "title": "Event-Driven Architecture",
+  "desc": "Services publish and subscribe to events (Kafka, RabbitMQ) instead of calling each other directly. You gain loose coupling; debugging and ordering get harder.",
+  "link": "https://martinfowler.com/articles/201701-event-driven.html"
  }
 }
